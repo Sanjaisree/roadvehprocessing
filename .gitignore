@@ -1,0 +1,46 @@
+# =========================
+# PyCharm / IDE files
+# =========================
+.idea/
+*.iml
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+.env
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# YOLO / CV artifacts (OPTIONAL)
+# Uncomment if you DO NOT want these on GitHub
+# =========================
+yolov4.weights
+# yolov4.cfg
+# coco.names
+
+# =========================
+# Video / Image outputs
+# =========================
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.png
